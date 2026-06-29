@@ -14,7 +14,7 @@ az extension add --name application-insights --only-show-errors >/dev/null 2>&1 
 
 # --- Configuration -----------------------------------------------------------
 SUFFIX="${SUFFIX:-$(openssl rand -hex 4)}"
-RESOURCE_GROUP="${RESOURCE_GROUP:-foundry-hackathon-rg-$SUFFIX}"
+RESOURCE_GROUP="fsc-hackathon-Foundry-rg-01"
 LOCATION="${LOCATION:-swedencentral}"
 FOUNDRY_RESOURCE_NAME="${FOUNDRY_RESOURCE_NAME:-foundry-hack-$SUFFIX}"
 PROJECT_NAME="${PROJECT_NAME:-factory-project}"
